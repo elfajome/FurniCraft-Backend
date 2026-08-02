@@ -1,0 +1,11 @@
+// jsconfig.json used for editor IntelliSense and module resolution in JavaScript projects
+// This file is not a TypeScript configuration file, but it helps editors understand the structure of the project
+{
+    "compilerOptions": {
+        "module": "ESNext",
+        "target": "ES2022"
+    },
+    "exclude": [
+        "node_modules"
+    ]
+}
