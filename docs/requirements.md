@@ -40,7 +40,7 @@
 
 | Tool | Version | Why |
 | --- | --- | --- |
-| Node.js | 18+ (declared in [`package.json` → `engines`](../package.json)) | Server runtime |
+| Node.js | 20+ (declared in [`package.json` → `engines`](../package.json)) — required for the global `crypto`/Web Crypto API the `mongodb` driver depends on; also polyfilled defensively in [`db/mongo.js`](../src/db/mongo.js) in case a host ignores `engines` | Server runtime |
 | MongoDB | Any recent version compatible with the driver in use | Primary database |
 | npm | Ships with Node | Installing dependencies |
 
@@ -57,7 +57,7 @@ Reference: [`.env.example`](../.env.example):
 | `MONGO_URI` | **Yes** | MongoDB connection string — the server refuses to boot without it ([`validateConfig`](../src/config/env.js)) |
 | `JWT_SECRET` | **Yes in production** | JWT signing secret; in development it falls back to an insecure default (`dev-secret`), but the server refuses to boot with that value in `production` |
 | `JWT_EXPIRES_IN` | No (defaults to `12h`) | Token lifetime |
-| `CLIENT_ORIGIN` | No (defaults to `http://localhost:3000`) | Allowed CORS origin |
+| `CLIENT_ORIGIN` | No (defaults to `http://localhost:3000`) | The single allowed CORS origin (see `corsOptions` in [`app.js`](../src/app.js)) — only one value at a time, so a deployed frontend and a local dev frontend can't both reach the API simultaneously without changing this |
 
 ## 5. Roles matrix
 

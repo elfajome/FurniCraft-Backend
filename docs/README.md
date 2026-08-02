@@ -2,7 +2,7 @@
 
 This folder is the **single source of truth** for FurniCraft's documentation, and the navigation map between the documentation files and the actual project files.
 
-> The top-level `README.md` in the project root is intentionally left empty — this folder is its full replacement.
+> The top-level `README.md` in the project root is the front door (quick start, feature summary, live API link) — this folder is where the detail lives.
 
 ## Documentation map
 

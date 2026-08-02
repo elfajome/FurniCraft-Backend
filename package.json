@@ -1,8 +1,14 @@
 {
   "name": "furnicraft",
   "version": "1.0.0",
+  "description": "FurniCraft REST API — Express/MongoDB backend for a furniture e-commerce platform, with transactional checkout, JWT auth, and role-based admin.",
   "main": "src/server.js",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/elfajome/FurniCraft-Backend.git"
+  },
+  "homepage": "https://furnicraft-backend-production.up.railway.app/health",
   "engines": {
     "node": ">=20.0.0"
   },
